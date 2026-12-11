@@ -29,7 +29,7 @@
     * awk '{print length($0)}' /etc/passwd
 
 ### **sed**
-* **Deinition** 
+* **Definition** 
     * A stream editor that performs operations on files and standard output
 * **Usage**
     * sed + options + sed script + file
@@ -47,4 +47,20 @@
 * **Examples**
   * ls | grep .txt
     * list all files in the home directory that are txt files.
-  * print sa
+  * cat access.log | grep Touka
+    * prints the access log but only keeping the file containing the word Touka.
+  * history | tail -10
+    * prints the history of every command typed and keeps 
+  
+### Explaining the standard output 
+* **Explanation** 
+  * Overwrites the file, if file exits then it overwrites the file.
+* **Examples**
+  * cat part1.txt part2.txt > combined.txt
+  * ls *.csv > csv-files.txt
+  * head -n 15 access.log > first15.txt
+
+### Explaining how to append output of a command to a file.
+* cut -d ' ' -f3 access.log >> users.txt
+* ls -l >> file-history.txt
+* cat extra-users.txt >> users.txt
