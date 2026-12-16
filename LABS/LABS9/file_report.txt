@@ -1,0 +1,17 @@
+All files in my home directory
+access.log, assets, .bash_aliases, .bash_history, .bash_logout, .bashrc,
+.bashrc.bk_1793918404, .cache, cis106, .config, config, .copilot, core.rb,
+core.rb.1, Desktop, Documents, .dotnet, Downloads, .face, .face.icon,
+.gitconfig, .gnupg, .local, Music, Pictures, .profile, Public, sample_files,
+scripts, sorted_access_log_by_endpoint.log, sorted_access_log_by_uname.log,
+.ssh, .sudo_as_admin_successful, .sysinfo.sh, Templates,
+.vboxclient-clipboard-tty2-control.pid, .vboxclient-clipboard-tty2-service.pid,
+.vboxclient-draganddrop-tty2-control.pid,
+.vboxclient-hostversion-tty2-control.pid, .vboxclient-seamless-tty2-control.pid,
+.vboxclient-vmsvga-session-tty2-control.pid,
+.vboxclient-vmsvga-session-tty2-service.pid, Videos, .vscode, vscode.sh,
+vscode.sh.1, .vscode-shared, website_ch1_lab7, .wget-hsts, wildcardpractice
+Total number of files in my home directory
+25
+Total number of directories in my home directory
+24
