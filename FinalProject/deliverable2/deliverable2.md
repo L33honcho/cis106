@@ -8,10 +8,10 @@
 
 ### Question 2 
 * What is the Debian login screen?
-* ![deliverable2](deliverable2.png)
+* ![deliverables2](deliverables2.png)
 ### Question 3
 * What is the IP address of your Debian Server Virtual Machine?
-* ![deliverable3](deliverable3.png)
+* <img src="deliverable3.png" width="400">
 
 ### Question 4 
 * How do you work with the Firewall in Debian?
@@ -45,8 +45,8 @@
     * ![deliverable8](deliverable8.png)
 
   * f. What are some common configuration files for Apache?
-    * CommandL: Customlog log_file format [condition]
-    * ![deliverable9](deliverable9.png)
+    * Some common configuration files would be apache2.conf or ports.conf.
+
   * g. Where does Apache store logs?
     * Apache store logs in two places , one in the access log and the other in the error log. 
       * Access log include information about client request.
